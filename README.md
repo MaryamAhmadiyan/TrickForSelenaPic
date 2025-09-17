@@ -1,4 +1,4 @@
-# Accordion-Menu-By-React
+# Accordion-Trick-By-Html,Css
 
 **If you have a lot of information to display on your site, why don't you use my accordion menu**
 
@@ -9,11 +9,9 @@
 
 - Developed by Maryam Ahmadiyan
 
-- Created - 2022-11-26
+- Created - 2025-11-26
 
 - Technologies Used - Html , css 
-
-- Hooks Used : useState 
 
 - Role - Frontend
 
